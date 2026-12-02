@@ -59,11 +59,11 @@ title: 学术发表
 
 ## 会议论文
 
-1. **Li, T., Shi, H., Zhao, C. and Xiong, Y.** (2026) 'Vision-Based Obstacle Separation for Strawberry Harvesting in Clusters Using Hierarchical Reinforcement Learning', In: *2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)*. Accepted; proceedings metadata pending.
-   [Preprint ↗](https://arxiv.org/abs/2607.13799)
+1. **Li, T., Shi, H., Zhao, C. and Xiong, Y.** (2026) 'Vision-Based Obstacle Separation for Strawberry Harvesting in Clusters Using Hierarchical Reinforcement Learning', In: *2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)*.
+   [DOI ↗](https://doi.org/10.1109/IROS61738.2026.11776663) | [预印本 ↗](https://arxiv.org/abs/2607.13799)
 
-2. **Miao, C., Li, T. and Xiong, Y.** (2026) 'Learning the Full Process of Strawberry Harvesting: A Reinforcement Learning Approach for Obstacle Separation, Detachment, and Placement', In: *2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)*. Accepted; proceedings metadata pending.
-   [Related preprint ↗](https://arxiv.org/abs/2607.14708)
+2. **Miao, C., Li, T. and Xiong, Y.** (2026) 'Reinforcement Learning for the Full Strawberry Harvesting Process: Obstacle Separation, Detachment, and Placement', In: *2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)*.
+   [DOI ↗](https://doi.org/10.1109/IROS61738.2026.11776930) | [预印本 ↗](https://arxiv.org/abs/2607.14708)
 
 3. **Chen, X., Wang, Y., Yang, L., Li, H. and Xiong, Y.** (2026) 'Hybrid Rigid-Soft Robotic Gripper with Shape Adaptation, Uniform Force Distribution, and Self-Locking Capabilities', In: *2026 IEEE International Conference on Robotics and Automation (ICRA)*.
    [DOI ↗](https://doi.org/10.1109/ICRA57385.2026.11696406)
