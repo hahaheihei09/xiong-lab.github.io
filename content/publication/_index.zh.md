@@ -8,58 +8,65 @@ title: 学术发表
 
 ## 期刊论文
 
-1. **Zhu, T., Zhao, C., Miao, Z., Zhang, W. and Xiong, Y.** (2026) 'Six-DoF Strawberry Harvesting Pose Selection and Adaptive Obstacle Clearing in Occluded Environments', *Advanced Intelligent Systems*. 已接收，待正式发表。[接收新闻 ↗](../post/26-09-25-ais-paper/)
+1. **Ge, Y., Zhao, Q., Sun, M., Zhao, H. and Xiong, Y.** (2027) 'Harvesting sequence planning for strawberries in clusters using Large Language and Vision–Language Models', *Computers and Electronics in Agriculture*, 257, 112591.
+   [DOI ↗](https://doi.org/10.1016/j.compag.2026.112591) | [接收新闻 ↗](../post/26-10-21-llm-vlm-harvesting/) | [早期预印本 ↗](https://doi.org/10.2139/ssrn.5553835)
 
-2. **Yang, L., Hu, S., Sun, M. and Xiong, Y.** (2026) 'Harvesting Sequence Optimization for Clustered Strawberries Using a Fruit-Level Harvesting Difficulty Score', *Computers and Electronics in Agriculture*. 已接收，待正式发表。[接收新闻 ↗](../post/26-09-18-compag-harvesting-sequence/)
+2. **Zhu, T., Zhao, C., Miao, Z., Zhang, W. and Xiong, Y.** (2026) 'Six-DoF Strawberry Harvesting Pose Selection and Adaptive Obstacle Clearing in Occluded Environments', *Advanced Intelligent Systems*. 2026年10月15日在线发表。
+   [DOI ↗](https://doi.org/10.1002/aisy.70582) | [接收新闻 ↗](../post/26-09-25-ais-paper/)
 
-3. **Zhao, Q., Ge, Y., Zhao, H. and Xiong, Y.** (2026) 'Active obstacle separation: Vision-language model (VLM) driven clearing decisions for robotic harvesting', *Smart Agricultural Technology*, 14, p. 102037.
+3. **Yang, L., Hu, S., Sun, M. and Xiong, Y.** (2026) 'Harvesting Sequence Optimization for Clustered Strawberries Using a Fruit-Level Harvesting Difficulty Score', *Computers and Electronics in Agriculture*, 254, 112449.
+   [DOI ↗](https://doi.org/10.1016/j.compag.2026.112449) | [接收新闻 ↗](../post/26-09-18-compag-harvesting-sequence/)
+
+4. **Zhao, Q., Ge, Y., Zhao, H. and Xiong, Y.** (2026) 'Active obstacle separation: Vision-language model (VLM) driven clearing decisions for robotic harvesting', *Smart Agricultural Technology*, 14, p. 102037.
    [DOI ↗](https://doi.org/10.1016/j.atech.2026.102037)
 
-4. **Zhen, J., Ge, Y., Zhu, T., Zhao, H. and Xiong, Y.** (2026) 'Real-time multi-attribute quality grading of tabletop strawberries under occlusions for harvesting robots', *Smart Agricultural Technology*, 14, p. 101960.
+5. **Zhen, J., Ge, Y., Zhu, T., Zhao, H. and Xiong, Y.** (2026) 'Real-time multi-attribute quality grading of tabletop strawberries under occlusions for harvesting robots', *Smart Agricultural Technology*, 14, p. 101960.
    [DOI ↗](https://doi.org/10.1016/j.atech.2026.101960)
 
-5. **Sun, M., Zhao, C., Yang, L., Liu, H., Hu, S. and Xiong, Y.** (2026) 'Vision-based early fault diagnosis and self-recovery for strawberry harvesting robots', *Artificial Intelligence in Agriculture*.
+6. **Sun, M., Zhao, C., Yang, L., Liu, H., Hu, S. and Xiong, Y.** (2026) 'Vision-based early fault diagnosis and self-recovery for strawberry harvesting robots', *Artificial Intelligence in Agriculture*, 16(3).
    [DOI ↗](https://doi.org/10.1016/j.aiia.2026.05.009)
 
-6. **Yang, N., Ji, P., Lin, S. and Xiong, Y.** (2026) 'PHDT-DETR: A Lightweight End-to-End Detector for On-Device Truss Tomato Detection in Greenhouses', *Smart Agricultural Technology*, p. 101742.
+7. **Yang, N., Ji, P., Lin, S. and Xiong, Y.** (2026) 'PHDT-DETR: A Lightweight End-to-End Detector for On-Device Truss Tomato Detection in Greenhouses', *Smart Agricultural Technology*, 13, 101742.
    [DOI ↗](https://doi.org/10.1016/j.atech.2025.101742)
 
-7. **Sun, M., Hu, S., Zhao, C. and Xiong, Y.** (2026) 'Light-resilient visual regression of strawberry ripeness for robotic harvesting', *Computers and Electronics in Agriculture*, 241, p. 111169.
+8. **Sun, M., Hu, S., Zhao, C. and Xiong, Y.** (2026) 'Light-resilient visual regression of strawberry ripeness for robotic harvesting', *Computers and Electronics in Agriculture*, 241, p. 111169.
    [DOI ↗](https://doi.org/10.1016/j.compag.2025.111169)
 
-8. **Hu, S., Sun, M., Zhao, C. and Xiong, Y.** (2026) 'Calibration-enhanced multi-view RGB-D vision for robust recognition and 3D localization of strawberries under occlusions', *Computers and Electronics in Agriculture*, 241, p. 111221.
+9. **Hu, S., Sun, M., Zhao, C. and Xiong, Y.** (2026) 'Calibration-enhanced multi-view RGB-D vision for robust recognition and 3D localization of strawberries under occlusions', *Computers and Electronics in Agriculture*, 241, p. 111221.
    [DOI ↗](https://doi.org/10.1016/j.compag.2025.111221)
 
-9. **Hu, Z., Chen, L. and Xiong, Y.** (2026) 'Strawberry bruise susceptibility analysis based on discrete element method coupled with finite element simulation', *Postharvest Biology and Technology*, 232, p. 113964.
+10. **Hu, Z., Chen, L. and Xiong, Y.** (2026) 'Strawberry bruise susceptibility analysis based on discrete element method coupled with finite element simulation', *Postharvest Biology and Technology*, 232, p. 113964.
    [DOI ↗](https://doi.org/10.1016/j.postharvbio.2025.113964)
 
-10. **Yang, L., Li, H., Lin, S. and Xiong, Y.** (2026) 'High-Tolerance Soft-Rigid Gripper for Low-Damage Robotic Strawberry Harvesting', *IEEE Robotics and Automation Letters*, 11(1), pp. 121–128.
+11. **Yang, L., Li, H., Lin, S. and Xiong, Y.** (2026) 'High-Tolerance Soft-Rigid Gripper for Low-Damage Robotic Strawberry Harvesting', *IEEE Robotics and Automation Letters*, 11(1), pp. 121–128.
     [DOI ↗](https://doi.org/10.1109/LRA.2025.3630528)
 
-11. **Ji, P., Yang, N., Lin, S. and Xiong, Y.** (2025) 'EDI-YOLO: An Instance Segmentation Network for Tomato Main Stems and Lateral Branches in Greenhouse Environments', *Horticulturae*, 11(10), p. 1260.
+12. **Ji, P., Yang, N., Lin, S. and Xiong, Y.** (2025) 'EDI-YOLO: An Instance Segmentation Network for Tomato Main Stems and Lateral Branches in Greenhouse Environments', *Horticulturae*, 11(10), p. 1260.
     [DOI ↗](https://doi.org/10.3390/horticulturae11101260)
 
-12. **Zhu, T., Zhang, W., Miao, Z., Zhao, C. and Xiong, Y.** (2025) 'YOLOv11-SKP: an enhanced model for strawberry bounding box and key point detection in harvesting scenarios', *Engineering Research Express*, 7(4), p. 045217.
+13. **Zhu, T., Zhang, W., Miao, Z., Zhao, C. and Xiong, Y.** (2025) 'YOLOv11-SKP: an enhanced model for strawberry bounding box and key point detection in harvesting scenarios', *Engineering Research Express*, 7(4), p. 045217.
     [DOI ↗](https://doi.org/10.1088/2631-8695/ae0de3)
 
-13. **Wang, Y., Hu, H., Wu, S. and Xiong, Y.** (2025) 'Enhancing Weeding Efficiency: Addressing Targeting Positional Errors and Key Determinants of Cutting Efficiency in Laser Weeding Robots', *IEEE Transactions on AgriFood Electronics*.
+14. **Wang, Y., Hu, H., Wu, S. and Xiong, Y.** (2025) 'Enhancing Weeding Efficiency: Addressing Targeting Positional Errors and Key Determinants of Cutting Efficiency in Laser Weeding Robots', *IEEE Transactions on AgriFood Electronics*, 3(1), pp. 263–271.
     [DOI ↗](https://doi.org/10.1109/TAFE.2025.3546731)
 
-14. **Miao, Z., Chen, Y., Yang, L., Hu, S. and Xiong, Y.** (2025) 'A Fast Path-Planning Method for Continuous Harvesting of Table-Top Grown Strawberries', *IEEE Transactions on AgriFood Electronics*.
+15. **Miao, Z., Chen, Y., Yang, L., Hu, S. and Xiong, Y.** (2025) 'A Fast Path-Planning Method for Continuous Harvesting of Table-Top Grown Strawberries', *IEEE Transactions on AgriFood Electronics*.
     [DOI ↗](https://doi.org/10.1109/TAFE.2025.3528403)
 
-15. **Zhu, T., Miao, Z., Zhao, C., Chen, L. and Xiong, Y.** (2024) 'Five-degree-of-freedom strawberry pose estimation using key points and oriented bounding box detection', *Computers and Electronics in Agriculture*, 239, p. 110974.
+16. **Zhu, T., Miao, Z., Zhao, C., Chen, L. and Xiong, Y.** (2024) 'Five-degree-of-freedom strawberry pose estimation using key points and oriented bounding box detection', *Computers and Electronics in Agriculture*, 239, p. 110974.
     [DOI ↗](https://doi.org/10.1016/j.compag.2024.110974)
-
 ---
 
 ## 会议论文
 
-1. **Li, T., Shi, H., Zhao, C. and Xiong, Y.** (2026) 'Vision-Based Obstacle Separation for Strawberry Harvesting in Clusters Using Hierarchical Reinforcement Learning', In: *2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)*. Accepted.
+1. **Li, T., Shi, H., Zhao, C. and Xiong, Y.** (2026) 'Vision-Based Obstacle Separation for Strawberry Harvesting in Clusters Using Hierarchical Reinforcement Learning', In: *2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)*. Accepted; proceedings metadata pending.
+   [Preprint ↗](https://arxiv.org/abs/2607.13799)
 
-2. **Miao, C., Li, T. and Xiong, Y.** (2026) 'Learning the Full Process of Strawberry Harvesting: A Reinforcement Learning Approach for Obstacle Separation, Detachment, and Placement', In: *2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)*. Accepted.
+2. **Miao, C., Li, T. and Xiong, Y.** (2026) 'Learning the Full Process of Strawberry Harvesting: A Reinforcement Learning Approach for Obstacle Separation, Detachment, and Placement', In: *2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)*. Accepted; proceedings metadata pending.
+   [Related preprint ↗](https://arxiv.org/abs/2607.14708)
 
-3. **Chen, X., Wang, Y., Yang, L., Li, H. and Xiong, Y.** (2026) 'Hybrid Rigid-Soft Robotic Gripper with Shape Adaptation, Uniform Force Distribution, and Self-Locking Capabilities', In: *2026 IEEE International Conference on Robotics and Automation (ICRA)*. Accepted.
+3. **Chen, X., Wang, Y., Yang, L., Li, H. and Xiong, Y.** (2026) 'Hybrid Rigid-Soft Robotic Gripper with Shape Adaptation, Uniform Force Distribution, and Self-Locking Capabilities', In: *2026 IEEE International Conference on Robotics and Automation (ICRA)*.
+   [DOI ↗](https://doi.org/10.1109/ICRA57385.2026.11696406)
 
 4. **Zhen, J., Ge, Y., Zhu, T., Zhao, H. and Xiong, Y.** (2025) 'Online Estimation of Table-Top Grown Strawberry Mass in Field Conditions with Occlusions', In: *2025 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)*, pp. 3040–3047.
    [DOI ↗](https://doi.org/10.1109/IROS60139.2025.11247282)
@@ -74,8 +81,6 @@ title: 学术发表
 1. **Zhao, Z., Wang, S., Miao, Z. and Xiong, Y.** (2026) 'HarvestFlex: Strawberry Harvesting via Vision-Language-Action Policy Adaptation in the Wild', *arXiv preprint arXiv:2603.05982*.
    [arXiv ↗](https://arxiv.org/abs/2603.05982)
 
-2. **Ge, Y., Zhao, Q., Sun, M., Zhao, H. and Xiong, Y.** (2025) 'Occlusion-Aware Harvesting Sequence Planning for Strawberries in Clusters Using Large Language and Vision-Language Models', *SSRN Electronic Journal*.
-   [DOI ↗](https://dx.doi.org/10.2139/ssrn.5553835) | [SSRN ↗](https://ssrn.com/abstract=5553835)
 
 ---
 
@@ -92,6 +97,6 @@ title: 学术发表
 
 ---
 
-*最后更新：2026年9月*
+*最后更新：2026年12月*
 
-*合计：15篇期刊论文（含2篇已接收论文）· 5篇会议论文 · 2篇预印本 · 3项美国专利*
+*合计：16篇期刊论文 · 5篇会议论文 · 1篇预印本 · 3项美国专利*
