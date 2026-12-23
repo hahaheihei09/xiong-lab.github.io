@@ -7,16 +7,6 @@ sections:
   - block: slider
     content:
       slides:
-      - title: 👋 欢迎来到我们的实验室
-        content: 一起看看我们正在开展的工作……
-        align: center
-        background:
-          image:
-            filename: IMG_0722.JPG
-            filters:
-              brightness: 0.7
-          position: right
-          color: '#666'
       - title:
         content: 团队协作完成机器人装配。
         align: left

@@ -8,16 +8,6 @@ sections:
   - block: slider
     content:
       slides:
-      - title: 👋 Welcome to the group
-        content: Take a look at what we're working on...
-        align: center
-        background:
-          image:
-            filename: IMG_0722.JPG
-            filters:
-              brightness: 0.7
-          position: right
-          color: '#666'
       - title: 
         content: 'Assembling the robot and working closely as a team!'
         align: left
