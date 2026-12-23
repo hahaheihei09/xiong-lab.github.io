@@ -26,6 +26,9 @@ zh:
       - name: 研究项目
         url: projects
         weight: 40
+      - name: 产品手册
+        url: https://xiong-lab.cn/products/
+        weight: 42
       - name: 视频
         url: video
         weight: 45
