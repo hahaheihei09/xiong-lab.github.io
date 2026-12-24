@@ -1,0 +1,21 @@
+{{/* Self-hosted, silent background video, used only on both localized homepages. */}}
+{{ $content := .wcBlock.content }}
+<link rel="stylesheet" href="{{ "media/homepage-hero.css" | relURL }}?v=3">
+<script>document.body.classList.add('homepage-hero-page');</script>
+<div class="hero-fallback" aria-hidden="true"></div>
+<video autoplay muted loop playsinline preload="metadata" poster="{{ "media/homepage-poster.webp" | relURL }}" data-src="{{ "media/homepage-hero.mp4" | relURL }}" data-mobile-src="{{ "media/homepage-hero-mobile.mp4" | relURL }}" aria-hidden="true"></video>
+<div class="hero-inner">
+  <div class="hero-kicker">{{ $content.kicker }}</div>
+  <h1 class="hero-heading">{{ $content.headline_first }}<br>{{ $content.headline_second }}</h1>
+  <p class="hero-copy">{{ $content.text }}</p>
+  <div class="hero-actions">
+    <a class="hero-btn primary" href="{{ "products/" | relLangURL }}">{{ $content.products_label }}</a>
+    <a class="hero-btn secondary" href="{{ "projects/" | relLangURL }}">{{ $content.research_label }}</a>
+  </div>
+</div>
+<div class="hero-foot">
+  <span>{{ $content.caption }}</span>
+  <a href="#section-collection">{{ $content.news_label }}</a>
+  <button type="button" class="video-toggle" hidden data-play="{{ $content.play_label }}" data-pause="{{ $content.pause_label }}">{{ $content.pause_label }}</button>
+</div>
+<script src="{{ "media/homepage-hero.js" | relURL }}?v=3" defer></script>

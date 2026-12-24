@@ -4,16 +4,21 @@ date: 2024-04-24
 type: landing
 
 sections:
-  - block: hero
+  - block: homepage_video
+    id: section-hero
     content:
-      title: |
-        草莓采摘机器人小组
-      image:
-        filename: welcome.jpg
-      text: |
-        <br>
-
-        我们隶属于**国家农业信息化工程技术研究中心（Nercita）**，聚焦草莓采摘机器人、激光除草机器人和设施番茄机器人系统等关键技术研发与应用。
+      kicker: "S-H ROBOTICS LAB · 国家农业信息化工程技术研究中心"
+      headline_first: 让机器人走进
+      headline_second: 真实农业生产
+      text: 面向农业生产实际需求，研发草莓采摘、激光除草和设施番茄作业机器人，推动前沿技术从实验室走向生产一线。
+      products_label: 产品展示
+      research_label: 研究项目
+      caption: 柔采 HarvestFlex · 温室多机示范
+      news_label: 最新动态
+      play_label: 播放视频
+      pause_label: 暂停视频
+    design:
+      css_class: video-hero zh
 
   - block: collection
     content:

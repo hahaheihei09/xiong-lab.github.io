@@ -5,18 +5,22 @@ date: 2024-04-24
 type: landing
 
 sections:
-  - block: hero
+  - block: homepage_video
+    id: section-hero
     content:
-      title: |
-        S-H
-        Robotics Lab
-      image:
-        filename: welcome.jpg
-      text: |
-        <br>
-        
-        As a laboratory at the **China National Engineering Research Center for Information Technology in Agriculture (Nercita)**, we focus on advancing key technologies and their applications in strawberry harvesting robots, laser weeding robots, and robotic systems for protected tomato cultivation.
-  
+      kicker: S-H ROBOTICS LAB · NERCITA
+      headline_first: Robotics for
+      headline_second: the future of farming.
+      text: Advancing strawberry harvesting, laser weeding and protected-crop robotics, from research to real-world applications.
+      products_label: Explore products
+      research_label: Research projects
+      caption: HarvestFlex · Greenhouse deployment
+      news_label: Latest news
+      play_label: Play video
+      pause_label: Pause video
+    design:
+      css_class: video-hero
+
   - block: collection
     content:
       title: Latest News
